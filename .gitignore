@@ -1,0 +1,14 @@
+build/
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.exe
+*.log
+perf.data
+perf.data.old
+core
+vgcore.*
+
+.~
